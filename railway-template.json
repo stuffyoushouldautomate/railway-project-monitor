@@ -1,0 +1,77 @@
+{
+  "name": "Railway Project Monitor",
+  "description": "AI-powered Railway project monitoring and deployment assistant. Get smart insights, automated summaries, and step-by-step deployment guidance.",
+  "version": "1.0.0",
+  "services": [
+    {
+      "name": "railway-monitor-frontend",
+      "source": {
+        "type": "github",
+        "repo": "your-username/railway-project-monitor",
+        "branch": "main"
+      },
+      "variables": {
+        "NODE_ENV": "production",
+        "REACT_APP_API_URL": "${{RAILWAY_PUBLIC_DOMAIN}}"
+      },
+      "settings": {
+        "rootDirectory": "frontend",
+        "startCommand": "npm start",
+        "healthcheckPath": "/health",
+        "publicNetworking": {
+          "enabled": true,
+          "type": "http"
+        }
+      }
+    },
+    {
+      "name": "railway-monitor-backend",
+      "source": {
+        "type": "github",
+        "repo": "your-username/railway-project-monitor",
+        "branch": "main"
+      },
+      "variables": {
+        "PYTHON_ENV": "production",
+        "OPENAI_API_KEY": "",
+        "GOOGLE_API_KEY": "",
+        "ANTHROPIC_API_KEY": "",
+        "RAILWAY_TOKEN": "",
+        "SECRET_KEY": "${{secret(32)}}",
+        "DATABASE_URL": "${{RAILWAY_DATABASE_URL}}"
+      },
+      "settings": {
+        "rootDirectory": "backend",
+        "startCommand": "python app.py",
+        "healthcheckPath": "/health",
+        "publicNetworking": {
+          "enabled": true,
+          "type": "http"
+        }
+      }
+    },
+    {
+      "name": "railway-monitor-db",
+      "source": {
+        "type": "image",
+        "image": "postgres:15"
+      },
+      "variables": {
+        "POSTGRES_DB": "railway_monitor",
+        "POSTGRES_USER": "postgres",
+        "POSTGRES_PASSWORD": "${{secret(16)}}"
+      },
+      "settings": {
+        "publicNetworking": {
+          "enabled": false
+        }
+      }
+    }
+  ],
+  "networks": [
+    {
+      "name": "railway-monitor-network",
+      "services": ["railway-monitor-frontend", "railway-monitor-backend", "railway-monitor-db"]
+    }
+  ]
+}
