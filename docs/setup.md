@@ -30,7 +30,7 @@
 
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/your-username/railway-project-monitor.git
+   git clone https://github.com/stuffyoushouldautomate/railway-project-monitor.git
    cd railway-project-monitor
    ```
 
@@ -143,7 +143,7 @@ curl -X POST "https://your-app.railway.app/api/projects" \
 - 📧 Email: support@railwaymonitor.com
 - 💬 Discord: [Join our community](https://discord.gg/railwaymonitor)
 - 📖 Docs: [Full documentation](https://docs.railwaymonitor.com)
-- 🐛 Issues: [GitHub Issues](https://github.com/your-username/railway-project-monitor/issues)
+- 🐛 Issues: [GitHub Issues](https://github.com/stuffyoushouldautomate/railway-project-monitor/issues)
 
 ## 🔒 Security Best Practices
 

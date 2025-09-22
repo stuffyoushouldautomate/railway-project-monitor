@@ -18,7 +18,7 @@ We welcome contributions from the community! This guide will help you get starte
 
 1. **Fork and Clone**
    ```bash
-   git clone https://github.com/your-username/railway-project-monitor.git
+   git clone https://github.com/stuffyoushouldautomate/railway-project-monitor.git
    cd railway-project-monitor
    ```
 
@@ -398,7 +398,7 @@ SELECT * FROM projects LIMIT 5;
 ## 📞 Getting Help
 
 - **Discord**: [Join our community](https://discord.gg/railwaymonitor)
-- **GitHub Issues**: [Ask questions](https://github.com/your-username/railway-project-monitor/issues)
+- **GitHub Issues**: [Ask questions](https://github.com/stuffyoushouldautomate/railway-project-monitor/issues)
 - **Email**: contributors@railwaymonitor.com
 
 ## 📄 License

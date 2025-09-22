@@ -325,7 +325,7 @@ railway run psql $DATABASE_URL < backup.sql
 ### Getting Help
 
 - **Discord**: [Join our community](https://discord.gg/railwaymonitor)
-- **GitHub Issues**: [Report issues](https://github.com/your-username/railway-project-monitor/issues)
+- **GitHub Issues**: [Report issues](https://github.com/stuffyoushouldautomate/railway-project-monitor/issues)
 - **Email**: support@railwaymonitor.com
 - **Documentation**: [Full docs](https://docs.railwaymonitor.com)
 

@@ -1,6 +1,6 @@
 # Railway Project Monitor 🚀
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/your-template-id)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/stuffyoushouldautomate/railway-project-monitor)
 
 **AI-powered Railway project monitoring and deployment assistant** - Get smart insights, automated summaries, and step-by-step deployment guidance.
 
@@ -37,7 +37,7 @@
 5. Start monitoring! 🎉
 
 ### Option 2: Manual Setup
-1. Clone this repository
+1. Clone this repository: `git clone https://github.com/stuffyoushouldautomate/railway-project-monitor.git`
 2. Deploy to Railway using the template
 3. Configure environment variables
 4. Set up your AI provider
